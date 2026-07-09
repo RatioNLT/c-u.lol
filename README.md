@@ -8,7 +8,7 @@ but i don't know what to do
 so~~~ give some advice
 <br>
 i plan to dev a wiki and a forum
-<br.
+<br>
 and post some TUTORIALs.
 <br>
 that all,thank you
